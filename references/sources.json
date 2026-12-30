@@ -1,0 +1,31 @@
+{
+  "github_queries": [
+    "muse skill SKILL.md in:name,description,readme",
+    "agent-skills SKILL.md in:name,description,readme",
+    "topic:agent-skills",
+    "topic:claude-skills",
+    "muse-skills OR \"Muse AI\" skill in:name,description,readme"
+  ],
+  "seed_repositories": [
+    "win4r/MuseAI-Skills",
+    "RoadtoAGI/MUSE-skills",
+    "anthropics/skills",
+    "vercel-labs/agent-skills"
+  ],
+  "excluded_repositories": [
+    "MuYiOne/muse-auto-skill"
+  ],
+  "keyword_aliases": {
+    "复刻": ["video", "clone", "replicate", "remotion", "ffmpeg", "short", "tiktok", "douyin"],
+    "视频": ["video", "ffmpeg", "remotion", "reel", "youtube", "media"],
+    "美女": ["image", "video", "portrait", "comfyui", "flux", "generation"],
+    "自我进化": ["self-evolving", "evolve", "memory", "reflect", "auto-improve", "skill-creator"],
+    "进化": ["evolve", "self-improving", "memory", "learning", "reflect"],
+    "爆文": ["twitter", "x.com", "viral", "social", "content", "writing", "scraper"],
+    "推特": ["twitter", "x.com", "tweet", "social"],
+    "爬虫": ["scrape", "crawler", "browser", "playwright", "fetch"],
+    "写作": ["write", "copywriting", "article", "blog", "content"],
+    "封面": ["cover", "thumbnail", "design", "banner", "image"],
+    "自动化": ["automation", "workflow", "cron", "agent", "browser"]
+  }
+}
